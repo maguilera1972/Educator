@@ -14,11 +14,11 @@
   "license": "ISC",
   "description": "Plateforme LMS-Educator personnalisée",
   "dependencies": {
-    "@azure/msal-node": "^5.2.5",
+    "@azure/msal-node": "^7.1.0",
     "bcryptjs": "^3.0.3",
     "better-sqlite3": "^12.11.1",
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.3",
-    "multer": "^2.2.0"
+    "multer": "^2.5.0"
   }
 }
